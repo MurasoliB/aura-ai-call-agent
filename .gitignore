@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+data/
+venv/
+.venv/
+.pytest_cache/
+android-ring-forwarder/.gradle/
+android-ring-forwarder/build/
+android-ring-forwarder/app/build/
+android-ring-forwarder/local.properties
+*.apk
+*.aab
+*.log
